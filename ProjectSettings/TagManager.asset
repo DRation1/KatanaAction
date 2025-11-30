@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Platform
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Weather
+    uniqueID: 2922813657
+    locked: 0
+  - name: BG Images
+    uniqueID: 1197589345
+    locked: 0
+  - name: BG Object
+    uniqueID: 2449880833
+    locked: 0
+  - name: 
+    uniqueID: 4074123489
+    locked: 0
+  - name: 
+    uniqueID: 490388521
+    locked: 0
+  - name: Platform
+    uniqueID: 3563085733
+    locked: 0
+  - name: 
+    uniqueID: 2683265523
+    locked: 0
+  - name: Player
+    uniqueID: 1859634103
+    locked: 0
+  - name: Abilities
+    uniqueID: 1526456841
+    locked: 0
+  - name: ForeGround
+    uniqueID: 2597864879
+    locked: 0
